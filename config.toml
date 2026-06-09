@@ -1,4 +1,4 @@
-baseURL = "https://GITHUB_USER_NAME.github.io/GITHUB_USER_NAME-GITHUB_REPO_NAME/"
+baseURL = "https://pa-azdevops.github.io/pa-azdevops-cd_for_github_pages/"
 
 canonifyURLs = true
 
